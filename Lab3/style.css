@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    font-family: Verdana, sans-serif;
+    font-size: 100%;
+}
+
+.page-shell {
+    max-width: 1366px;
+    height: 100%;
+    margin: 0 auto;
+    background-image: url("img/background.jpg");
+    background-repeat: no-repeat;
+    background-position: center top;
+}
+
+.page-content {
+    max-width: 1065px;
+    margin: 0 auto;
+}
+
+header {
+    max-height: 50px;
+    margin: 0 auto;
+    padding-top: 45px;
+}
+
+header ul li {
+    list-style: none;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.brand {
+    float: left;
+    width: 102px;
+}
+
+.brand ul {
+    display: flex;
+}
+
+.brand img {
+    padding-top: 3px;
+    padding-right: 12px;
+}
+
+.logo-hover {
+    display: none;
+}
+
+.brand li a:hover .logo {
+    display: none;
+}
+
+.brand li a:hover .logo-hover {
+    display: block;
+}
+
+.brand li a:hover {
+    color: #f26522;
+}
+
+.brand-title {
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.brand-subtitle {
+    padding-top: 2px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact-info {
+    float: right;
+    text-align: right;
+}
+
+.contact-info h2 {
+    padding-top: 10px;
+}
+
+main {
+    padding-top: 90px;
+}
+
+.tour-card {
+    float: left;
+    margin-right: 64px;
+    padding-top: 0;
+}
+
+.tour-card:nth-child(3n) {
+    margin-right: 0;
+}
+
+.tour-card:nth-child(6n) {
+    margin-right: 0;
+}
+
+.tour-card ul li {
+    list-style: none;
+    text-align: center;
+}
+
+.tour-card img {
+    border: 2px solid;
+    border-image: linear-gradient(to bottom, #fff, #000) 1;
+    box-shadow: 0 5px 9px 5px black;
+}
+
+.tour-card ul li a {
+    text-decoration: none;
+}
+
+.tour-card ul li a span {
+    display: block;
+    clear: both;
+    padding-top: 15px;
+    color: white;
+    transform: translateY(-63px);
+}
+
+.tour-card ul li a span:hover {
+    color: #f26522;
+}
+
+.tour-overlay {
+    position: relative;
+    z-index: 10;
+    bottom: 63px;
+    width: 312px;
+    height: 63px;
+    background-color: #f26522;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-3px);
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.tour-card:hover .tour-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.tour-price {
+    float: left;
+    width: 20px;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.price-label {
+    color: white;
+    font-size: 10px;
+}
+
+.price-value {
+    color: white;
+    font-size: 20px;
+}
+
+.tour-details {
+    float: right;
+    padding-top: 25px;
+    padding-right: 20px;
+}
+
+.tour-details h2 {
+    display: inline;
+    margin: 0;
+    color: white;
+    font-size: 14px;
+}
+
+.tour-details::after {
+    padding-left: 15px;
+    color: white;
+    content: ">";
+}
+
+.tour-card li {
+    list-style: none;
+}
+
+.tour-card:hover .brand li a {
+    color: #f26522;
+}
+
+footer {
+    clear: both;
+    margin: 0 auto;
+    padding-top: 0;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+footer h1 {
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
