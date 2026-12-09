@@ -1,0 +1,351 @@
+@font-face {
+    font-family: "futura-bt";
+    src: url("fonts/Futura.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    background-color: white;
+    font-size: 100%;
+}
+
+.header-background {
+    width: 1400px;
+    height: 32px;
+    margin: 0 auto;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url("img/bg1.jpg");
+    background-position: top center;
+    justify-content: center;
+}
+
+.header-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1400px;
+    height: 110px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1030px;
+}
+
+.brand {
+    display: flex;
+}
+
+.brand h1,
+.brand span {
+    font-family: "Roboto", sans-serif;
+    font-size: 36px;
+}
+
+.brand h1 {
+    color: #424f57;
+}
+
+.brand span {
+    color: #14afca;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    gap: 65px;
+    text-transform: uppercase;
+}
+
+nav ul li {
+    color: #3e4c4e;
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    list-style: none;
+}
+
+nav ul li:first-child {
+    color: #14afca;
+}
+
+h2 {
+    color: #14afca;
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+p {
+    color: #424f57;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+}
+
+.hero-banner {
+    width: 1400px;
+    height: 450px;
+    margin: 0 auto;
+    padding: 0;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url("img/bg1.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 383px, 50% 100%, 0% 383px);
+    justify-content: center;
+    animation: hero-scroll linear both;
+    animation-timeline: scroll();
+    animation-range: entry 0% exit 100%;
+}
+
+@keyframes hero-scroll {
+    from {
+        background-position-y: 0%;
+    }
+
+    to {
+        background-position-y: 400%;
+    }
+}
+
+.hero-banner ul {
+    position: relative;
+    top: 173px;
+    margin: 0 auto;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.hero-banner ul li {
+    color: white;
+    font-family: "futura-bt", sans-serif;
+    font-size: 52px;
+    font-weight: 900;
+    list-style: none;
+}
+
+.about-section {
+    position: relative;
+    top: 108px;
+    height: 435px;
+}
+
+.about-section p:nth-child(2) {
+    padding-top: 25px;
+}
+
+.about-section p:nth-child(3) {
+    width: 970px;
+    margin: 0 auto;
+    padding-top: 40px;
+    color: #424f57;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+.companies-section {
+    width: 1400px;
+    height: 700px;
+    margin: 0 auto;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url("img/bg2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    clip-path: polygon(0% 0%, 50% 80px, 100% 0%, 100% 633px, 50% 100%, 0% 633px);
+    justify-content: center;
+    animation: companies-scroll linear both;
+    animation-timeline: scroll();
+    animation-range: entry 0% exit 100%;
+}
+
+@keyframes companies-scroll {
+    from {
+        background-position-y: 0%;
+    }
+
+    to {
+        background-position-y: 60%;
+    }
+}
+
+.companies-section h2 {
+    padding-top: 135px;
+}
+
+.companies-section > p {
+    padding-top: 15px;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+}
+
+.company-logos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 120px 55px;
+    width: 978px;
+    margin: 0 auto;
+    padding-top: 48px;
+    flex-wrap: wrap;
+}
+
+.company-logos img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.team-section h2 {
+    padding-top: 94px;
+}
+
+.team-section > p {
+    padding-top: 25px;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    margin: 0 auto;
+    padding-top: 45px;
+}
+
+.team-card img {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.team-card p {
+    width: 280px;
+    color: #424f57;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.testimonial-section {
+    width: 100%;
+    max-width: 1400px;
+    height: 576px;
+    margin: 0 auto;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url("img/bg3.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    clip-path: polygon(0% 0%, 50% 80px, 100% 0%, 100% 496px, 50% 100%, 0% 496px);
+    justify-content: center;
+    animation: testimonials-scroll linear both;
+    animation-timeline: scroll();
+    animation-range: entry 0% exit 100%;
+}
+
+@keyframes testimonials-scroll {
+    from {
+        background-position-y: 0%;
+    }
+
+    to {
+        background-position-y: 100%;
+    }
+}
+
+.testimonial-section h2 {
+    padding-top: 200px;
+}
+
+.testimonial-section p:nth-child(2) {
+    padding-top: 25px;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.testimonial-section p:nth-child(3) {
+    max-width: 875px;
+    margin: 0 auto;
+    padding-top: 40px;
+    color: #d3cccc;
+    font-family: "Open Sans", sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.testimonial-section p:nth-child(4) {
+    max-width: 680px;
+    margin: 0 auto;
+    padding-top: 20px;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-style: italic;
+    font-weight: 600;
+    text-align: right;
+}
+
+.why-section h2 {
+    padding-top: 100px;
+}
+
+.why-section p:nth-child(2) {
+    padding-top: 25px;
+}
+
+.why-section p:nth-child(3) {
+    padding-top: 54px;
+    color: #424f57;
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.why-section p:nth-child(3) br {
+    padding-top: 25px;
+}
+
+footer {
+    position: relative;
+    top: 110px;
+    padding-bottom: 104px;
+}
+
+footer p {
+    color: #3d3c3c;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+footer span {
+    font-weight: bold;
+}
