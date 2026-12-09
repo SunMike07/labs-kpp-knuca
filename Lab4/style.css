@@ -1,0 +1,318 @@
+* {
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    font-family: Verdana, sans-serif;
+    font-size: 100%;
+    background-image: url("img/background.png");
+    background-size: 100% 100vh;
+    background-repeat: no-repeat;
+}
+
+.site-header {
+    position: relative;
+    width: 100%;
+    height: 54px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.site-title {
+    position: relative;
+    top: 20px;
+    left: 78px;
+    width: 80px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.site-title:hover {
+    color: #3cb878;
+}
+
+.site-actions {
+    position: absolute;
+    top: 10px;
+    right: 312px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.action-icon {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-image: url("img/icons.png");
+    background-repeat: no-repeat;
+}
+
+.action-icon:hover {
+    background-image: url("img/icons-hover.png");
+}
+
+.calculator-icon {
+    background-position: 0 3px;
+}
+
+.calculator-icon:hover {
+    background-position: 1px 5px;
+}
+
+.message-icon {
+    background-position: -45px 3px;
+}
+
+.message-icon:hover {
+    background-position: -44px 5px;
+}
+
+.compass-icon {
+    background-position: -95px 3px;
+}
+
+.compass-icon:hover {
+    background-position: -94px 5px;
+}
+
+.account-links {
+    position: absolute;
+    right: 77px;
+    height: 17px;
+    padding-left: 20px;
+    border-left: 1px solid #303030;
+    font-size: 14px;
+}
+
+.account-links span {
+    color: white;
+}
+
+.account-links a,
+.form-tabs a,
+.terms-checkbox a {
+    color: #368268;
+    text-decoration: none;
+}
+
+.signup-card {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: 65px;
+    width: 444px;
+    height: 586px;
+    margin: 0 auto;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.form-tabs {
+    position: absolute;
+    top: 28px;
+    display: flex;
+    justify-content: space-between;
+    width: 322px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.accent-mark {
+    position: absolute;
+    top: 28px;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    background-color: #3cb878;
+}
+
+.active-tab {
+    font-size: 20px;
+}
+
+.form-tabs li a {
+    color: #3cb878;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.social-buttons {
+    position: absolute;
+    top: 63px;
+    display: flex;
+    justify-content: space-between;
+    width: 322px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.social-buttons button {
+    width: 157px;
+    height: 46px;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.facebook-button,
+.google-button {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 4px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.facebook-button {
+    background-color: #2d60b3;
+}
+
+.google-button {
+    background-color: #df4a32;
+}
+
+.social-buttons button:hover {
+    filter: brightness(0.92);
+}
+
+.social-buttons svg {
+    flex: 0 0 auto;
+    width: 24px;
+    height: 24px;
+    padding: 11px 10px;
+}
+
+.social-label {
+    padding: 2px 18px;
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+
+.form-divider {
+    position: absolute;
+    top: 138px;
+    display: flex;
+    justify-content: space-between;
+    width: 322px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.divider-line {
+    width: 135px;
+    height: 1px;
+    margin-top: 8px;
+    background-color: #eaeaea;
+}
+
+.form-divider span {
+    color: #848484;
+    font-size: 14px;
+}
+
+.form-fields {
+    position: absolute;
+    top: 168px;
+    display: inline-block;
+    width: 322px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.form-fields input[type="text"],
+.form-fields input[type="email"],
+.form-fields input[type="password"] {
+    box-sizing: content-box;
+    width: 322px;
+    height: 44px;
+    margin-top: 9px;
+    padding-left: 10px;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+}
+
+.form-fields input:focus {
+    outline: 1px solid #eaeaea;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.form-fields input::placeholder {
+    color: #bebebe;
+    font-size: 14px;
+}
+
+.terms-checkbox {
+    position: relative;
+    display: block;
+    color: #222;
+    font-size: 14px;
+}
+
+.terms-checkbox input {
+    position: relative;
+    width: 0;
+    height: 0;
+    margin-top: 33px;
+    cursor: pointer;
+}
+
+.checkbox-mark {
+    position: absolute;
+    top: 19px;
+    left: 0;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #e7e7e7;
+    border-radius: 2px;
+}
+
+.checkbox-mark::after {
+    position: absolute;
+    top: 1px;
+    left: 5px;
+    width: 3px;
+    height: 6px;
+    border: solid #3cb878;
+    border-width: 0 3px 3px 0;
+    content: "";
+    transform: rotate(45deg) scale(0);
+}
+
+.terms-checkbox input:checked ~ .checkbox-mark::after {
+    transform: rotate(45deg) scale(1);
+}
+
+.terms-checkbox span:last-child {
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+.terms-checkbox a {
+    color: #3cb878;
+}
+
+.terms-checkbox a:hover {
+    text-decoration: underline;
+}
+
+.create-account {
+    position: absolute;
+    top: 506px;
+    width: 322px;
+    height: 46px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #3cb878;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.create-account:hover {
+    background-color: #329f68;
+}

@@ -1,0 +1,235 @@
+@font-face {
+    font-family: "Arimo";
+    src: url("fonts/ArimoRegular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    background-color: white;
+    font-family: "Arimo", sans-serif;
+    font-size: 100%;
+}
+
+main {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 1192px;
+    height: 736px;
+    margin: 0 auto;
+    background-color: #3a4965;
+    color: #484848;
+}
+
+.pricing-wrapper {
+    position: relative;
+    top: 24px;
+    display: flex;
+    width: 1140px;
+    height: 680px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    color: #484848;
+    text-align: left;
+    text-transform: uppercase;
+    border-right: 2px solid #cfcfcf;
+}
+
+th {
+    color: white;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+thead tr:first-child th:first-child {
+    width: 310px;
+    height: 0;
+}
+
+.plan-intro {
+    position: relative;
+    top: 28px;
+    margin: 0 auto;
+    color: #484848;
+    text-align: center;
+}
+
+.plan-intro li {
+    list-style: none;
+}
+
+.plan-intro li:first-child {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.plan-intro li:last-child {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+thead tr:first-child th:nth-child(2) {
+    display: flex;
+    width: 277px;
+    height: 70px;
+    border: none;
+    background-color: #89c331;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+thead tr:first-child th:nth-child(3) {
+    width: 277px;
+    height: 70px;
+    border: none;
+    background-color: #f04a56;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+thead tr:first-child th:nth-child(4) {
+    width: 277px;
+    height: 70px;
+    border: none;
+    border-right: 1px solid #20807c;
+    background-color: #20807c;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+thead tr:nth-child(2) th {
+    height: 86px;
+}
+
+thead tr:nth-child(2) th ul {
+    position: relative;
+    top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #484848;
+    text-align: center;
+}
+
+thead tr:nth-child(2) th li {
+    list-style: none;
+}
+
+thead tr:nth-child(2) th li:first-child {
+    font-size: 60px;
+}
+
+thead tr:nth-child(2) th li:last-child {
+    font-size: 24px;
+    text-align: left;
+}
+
+thead tr:nth-child(2) th li span {
+    font-size: 18px;
+}
+
+
+tbody tr {
+    height: 69px;
+}
+
+tbody tr:nth-child(7) {
+    height: 100px;
+}
+
+tbody tr td {
+    padding: 25px;
+    background-color: #f2f2f2;
+    font-size: 16px;
+    text-align: center;
+}
+
+tbody tr:nth-child(2) td,
+tbody tr:nth-child(4) td,
+tbody tr:nth-child(6) td {
+    background-color: #e3e3e3;
+}
+
+tbody tr:nth-child(7) td:first-child {
+    background-color: #ddd;
+}
+
+
+tbody tr:not(:last-child) td:first-child ul {
+    position: relative;
+    top: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 0;
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    list-style: none;
+    text-align: center;
+}
+
+tbody tr td:first-child ul li {
+    font-size: 16px;
+}
+
+
+button {
+    width: 192px;
+    height: 49px;
+    border: 0;
+    border-bottom: 7px solid rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.08);
+}
+
+tbody tr:last-child td:first-child button {
+    background-color: #484848;
+}
+
+tbody tr:last-child td:nth-child(2) button {
+    background-color: #89c331;
+}
+
+tbody tr:last-child td:nth-child(3) button {
+    background-color: #f04a56;
+}
+
+tbody tr:last-child td:nth-child(4) button {
+    background-color: #20807c;
+}

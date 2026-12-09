@@ -1,0 +1,234 @@
+@font-face {
+    font-family: "Arimo";
+    src: url("fonts/ArimoRegular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    background-color: white;
+    font-family: "Arimo", sans-serif;
+    font-size: 100%;
+}
+
+main {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 1192px;
+    height: 660px;
+    margin: 0 auto;
+    background-color: #3a4965;
+    color: #484848;
+}
+
+.pricing-wrapper {
+    position: relative;
+    top: 24px;
+    display: flex;
+    width: 1140px;
+    height: 608px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    color: #484848;
+    text-align: left;
+    text-transform: uppercase;
+    border-top: 2px solid #cfcfcf;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+th {
+    color: white;
+    text-transform: uppercase;
+}
+
+thead tr:first-child th:first-child {
+    width: 198px;
+    height: 111px;
+}
+
+.plan-heading {
+    position: relative;
+    top: 20px;
+    margin: 0 auto;
+    color: #484848;
+    font-weight: bold;
+    text-align: center;
+}
+
+.plan-heading li {
+    list-style: none;
+}
+
+.plan-heading li:first-child {
+    font-size: 14px;
+}
+
+.plan-heading li:last-child {
+    padding-top: 5px;
+    font-size: 20px;
+}
+
+thead tr:first-child th:not(:first-child) ul {
+    position: relative;
+    top: 31px;
+    margin: 0 auto;
+    color: #484848;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+thead tr:first-child th:not(:first-child) li {
+    list-style: none;
+}
+
+
+thead tr:first-child th:nth-child(2),
+tbody tr td:nth-child(2) {
+    width: 157px;
+    background-color: #e3e3e3;
+}
+
+thead tr:first-child th:nth-child(3) {
+    width: 157px;
+    background-color: white;
+}
+
+thead tr:first-child th:nth-child(4),
+tbody tr td:nth-child(4) {
+    width: 157px;
+    background-color: #e3e3e3;
+}
+
+thead tr:first-child th:nth-child(5) {
+    width: 157px;
+    background-color: white;
+}
+
+thead tr:first-child th:nth-child(6),
+tbody tr td:nth-child(6) {
+    width: 157px;
+    background-color: #e3e3e3;
+}
+
+thead tr:first-child th:nth-child(7) {
+    width: 157px;
+    background-color: white;
+}
+
+
+tbody tr td:first-child {
+    height: 0;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+}
+
+tbody tr:first-child td:first-child {
+    background-color: #89c331;
+}
+
+tbody tr:nth-child(2) td:first-child {
+    background-color: #f04a56;
+}
+
+tbody tr:nth-child(3) td:first-child {
+    background-color: #20807c;
+}
+
+.plan-card {
+    position: relative;
+    text-align: center;
+}
+
+.plan-card h1 {
+    padding-top: 16px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.plan-card ul {
+    position: relative;
+    top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #484848;
+    text-align: center;
+}
+
+.plan-card ul li {
+    list-style: none;
+}
+
+.plan-card ul li:first-child {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.plan-card ul li:nth-child(2) {
+    color: white;
+    font-size: 18px;
+    text-align: left;
+}
+
+.plan-card ul li:last-child {
+    padding-left: 3px;
+    color: white;
+    font-size: 14px;
+    text-align: right;
+}
+
+.plan-card button {
+    position: relative;
+    top: 35px;
+    width: 144px;
+    height: 41px;
+    border: none;
+    border-bottom: 5px solid rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    background-color: #414141;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+tbody tr td:not(:first-child) ul {
+    position: relative;
+    top: 50px;
+    justify-content: center;
+    gap: 5px;
+    color: #484848;
+    font-size: 16px;
+    text-align: center;
+}
+
+tbody tr td:not(:first-child) ul li {
+    list-style: none;
+}
+
+tbody tr td:not(:first-child) ul li:nth-child(2) {
+    padding-top: 5px;
+}
